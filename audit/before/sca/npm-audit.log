@@ -1,0 +1,1111 @@
+# npm audit report
+
+adm-zip  <=0.6.0
+Severity: high
+Arbitrary File Write in adm-zip - https://github.com/advisories/GHSA-3v6h-hqm4-2rg6
+adm-zip: Uncontrolled memory allocation via the declared uncompressed size (DoS) - https://github.com/advisories/GHSA-7q85-xj36-vmfc
+adm-zip: Decompression-bomb protection (fix for CVE-2026-39244) can be bypassed by declaring uncompressed size as 0 - https://github.com/advisories/GHSA-rcw4-f5rp-g42v
+adm-zip extraction preserves SUID/SGID bits from untrusted ZIPs -> local privilege escalation - https://github.com/advisories/GHSA-j5f4-cc29-5x44
+adm-zip: Duplicate ZIP entry names: getEntry() and extractAllTo() resolve to different content - https://github.com/advisories/GHSA-p634-w6r4-rjp2
+adm-zip: getDataAsync() bypasses the maxOutputLength size guard enforced by the synchronous getData() path - https://github.com/advisories/GHSA-c6fg-446q-cg94
+adm-zip: Unhandled error event in async DEFLATE decompression crashes Node.js process (DoS) - https://github.com/advisories/GHSA-8238-w5pm-2374
+adm-zip: Crafted ZIP file triggers 4GB memory allocation - https://github.com/advisories/GHSA-xcpc-8h2w-3j85
+fix available via `npm audit fix --force`
+Will install selenium-webdriver@4.46.0, which is a breaking change
+node_modules/adm-zip
+  selenium-webdriver  2.43.1 - 4.0.0-rc-2
+  Depends on vulnerable versions of adm-zip
+  Depends on vulnerable versions of tmp
+  Depends on vulnerable versions of xml2js
+  node_modules/selenium-webdriver
+
+ajv  <=6.12.6
+Severity: moderate
+Prototype Pollution in Ajv - https://github.com/advisories/GHSA-v88g-cgmw-v5xw
+ajv has ReDoS when using `$data` option - https://github.com/advisories/GHSA-2g4f-4pwh-qvx6
+fix available via `npm audit fix`
+node_modules/ajv
+
+ansi-regex  3.0.0
+Severity: high
+Inefficient Regular Expression Complexity in chalk/ansi-regex - https://github.com/advisories/GHSA-93q8-gq69-wqmw
+fix available via `npm audit fix`
+node_modules/ansi-align/node_modules/ansi-regex
+node_modules/boxen/node_modules/ansi-regex
+node_modules/widest-line/node_modules/ansi-regex
+
+async  2.0.0 - 2.6.3
+Severity: high
+Prototype Pollution in async - https://github.com/advisories/GHSA-fwr7-v2mv-hh25
+fix available via `npm audit fix --force`
+Will install cypress@15.21.2, which is a breaking change
+node_modules/async
+node_modules/grunt-retire/node_modules/form-data/node_modules/async
+  getos  2.8.2 - 3.1.1
+  Depends on vulnerable versions of async
+  node_modules/getos
+    cypress  0.1.0 - 15.15.0
+    Depends on vulnerable versions of debug
+    Depends on vulnerable versions of extract-zip
+    Depends on vulnerable versions of getos
+    Depends on vulnerable versions of glob
+    Depends on vulnerable versions of lodash
+    Depends on vulnerable versions of minimist
+    Depends on vulnerable versions of moment
+    Depends on vulnerable versions of request
+    Depends on vulnerable versions of tmp
+    node_modules/cypress
+
+babel-traverse  *
+Severity: critical
+Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code - https://github.com/advisories/GHSA-67hx-6x53-jw92
+fix available via `npm audit fix`
+node_modules/nyc/node_modules/babel-traverse
+  babel-template  *
+  Depends on vulnerable versions of babel-traverse
+  node_modules/nyc/node_modules/babel-template
+  babel-types  <=6.14.0
+  Depends on vulnerable versions of babel-traverse
+  node_modules/nyc/node_modules/babel-types
+  istanbul-lib-instrument  <=1.10.2
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/nyc/node_modules/istanbul-lib-instrument
+    nyc  *
+    Depends on vulnerable versions of foreground-child
+    Depends on vulnerable versions of glob
+    Depends on vulnerable versions of istanbul-lib-instrument
+    Depends on vulnerable versions of istanbul-lib-report
+    Depends on vulnerable versions of istanbul-lib-source-maps
+    Depends on vulnerable versions of micromatch
+    Depends on vulnerable versions of mkdirp
+    Depends on vulnerable versions of rimraf
+    Depends on vulnerable versions of spawn-wrap
+    Depends on vulnerable versions of test-exclude
+    Depends on vulnerable versions of yargs
+    Depends on vulnerable versions of yargs-parser
+    node_modules/nyc
+      tap  0.4.0 - 16.3.10
+      Depends on vulnerable versions of coveralls
+      Depends on vulnerable versions of glob
+      Depends on vulnerable versions of nyc
+      Depends on vulnerable versions of tap-mocha-reporter
+      node_modules/tap
+        nodeunit  >=0.9.1
+        Depends on vulnerable versions of tap
+        node_modules/nodeunit
+
+bl  <1.2.3
+Severity: moderate
+Remote Memory Exposure in bl - https://github.com/advisories/GHSA-pp7h-53gx-mx7r
+No fix available
+node_modules/bl
+node_modules/npm/node_modules/request/node_modules/bl
+  request  *
+  Depends on vulnerable versions of bl
+  Depends on vulnerable versions of form-data
+  Depends on vulnerable versions of hawk
+  Depends on vulnerable versions of mime
+  Depends on vulnerable versions of qs
+  Depends on vulnerable versions of tough-cookie
+  Depends on vulnerable versions of tough-cookie
+  Depends on vulnerable versions of tunnel-agent
+  Depends on vulnerable versions of uuid
+  node_modules/cypress/node_modules/request
+  node_modules/grunt-retire/node_modules/request
+  node_modules/npm/node_modules/request
+  node_modules/request
+  node_modules/zaproxy/node_modules/request
+    coveralls  *
+    Depends on vulnerable versions of js-yaml
+    Depends on vulnerable versions of minimist
+    Depends on vulnerable versions of request
+    node_modules/coveralls
+    grunt-retire  >=0.1.1
+    Depends on vulnerable versions of request
+    Depends on vulnerable versions of retire
+    node_modules/grunt-retire
+    node-gyp  <=11.1.0
+    Depends on vulnerable versions of glob
+    Depends on vulnerable versions of request
+    Depends on vulnerable versions of tar
+    node_modules/npm/node_modules/node-gyp
+      npm  *
+      Depends on vulnerable versions of chownr
+      Depends on vulnerable versions of fs-vacuum
+      Depends on vulnerable versions of fstream
+      Depends on vulnerable versions of glob
+      Depends on vulnerable versions of hosted-git-info
+      Depends on vulnerable versions of ini
+      Depends on vulnerable versions of init-package-json
+      Depends on vulnerable versions of mkdirp
+      Depends on vulnerable versions of node-gyp
+      Depends on vulnerable versions of npm-registry-client
+      Depends on vulnerable versions of npm-user-validate
+      Depends on vulnerable versions of read-installed
+      Depends on vulnerable versions of read-package-json
+      Depends on vulnerable versions of read-package-tree
+      Depends on vulnerable versions of request
+      Depends on vulnerable versions of rimraf
+      Depends on vulnerable versions of semver
+      Depends on vulnerable versions of tar
+      node_modules/npm
+        grunt-npm-install  *
+        Depends on vulnerable versions of npm
+        node_modules/grunt-npm-install
+    npm-registry-client  *
+    Depends on vulnerable versions of request
+    node_modules/npm/node_modules/npm-registry-client
+    retire  <=3.2.4
+    Depends on vulnerable versions of read-installed
+    Depends on vulnerable versions of request
+    Depends on vulnerable versions of underscore
+    node_modules/retire
+    zaproxy  <=1.0.1
+    Depends on vulnerable versions of lodash
+    Depends on vulnerable versions of request
+    node_modules/zaproxy
+
+body-parser  <=1.20.8
+Severity: high
+body-parser vulnerable to denial of service when url encoding is enabled - https://github.com/advisories/GHSA-qwcr-r2fm-qrc7
+body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement - https://github.com/advisories/GHSA-v422-hmwv-36x6
+body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body - https://github.com/advisories/GHSA-27r3-jxmh-p828
+Depends on vulnerable versions of qs
+fix available via `npm audit fix`
+node_modules/body-parser
+  express  <=4.21.2 || 5.0.0-alpha.1 - 5.0.0
+  Depends on vulnerable versions of body-parser
+  Depends on vulnerable versions of cookie
+  Depends on vulnerable versions of path-to-regexp
+  Depends on vulnerable versions of qs
+  Depends on vulnerable versions of send
+  Depends on vulnerable versions of serve-static
+  node_modules/express
+
+brace-expansion  <=1.1.20
+Severity: high
+ReDoS in brace-expansion - https://github.com/advisories/GHSA-832h-xg76-4gv6
+brace-expansion Regular Expression Denial of Service vulnerability - https://github.com/advisories/GHSA-v6h2-p8h4-qcjw
+brace-expansion: Zero-step sequence causes process hang and memory exhaustion - https://github.com/advisories/GHSA-f886-m6hf-6m8v
+brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups - https://github.com/advisories/GHSA-3jxr-9vmj-r5cp
+brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash - https://github.com/advisories/GHSA-mh99-v99m-4gvg
+brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation - https://github.com/advisories/GHSA-rgw5-rvv9-x895
+brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service - https://github.com/advisories/GHSA-q2hr-2g5m-vwhr
+brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion - https://github.com/advisories/GHSA-qhr7-859c-m2p7
+brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion - https://github.com/advisories/GHSA-6j4f-fj2g-mc7p
+fix available via `npm audit fix`
+node_modules/brace-expansion
+node_modules/fsevents/node_modules/brace-expansion
+node_modules/npm/node_modules/fstream-npm/node_modules/fstream-ignore/node_modules/minimatch/node_modules/brace-expansion
+node_modules/npm/node_modules/glob/node_modules/minimatch/node_modules/brace-expansion
+node_modules/npm/node_modules/init-package-json/node_modules/glob/node_modules/minimatch/node_modules/brace-expansion
+node_modules/npm/node_modules/node-gyp/node_modules/minimatch/node_modules/brace-expansion
+node_modules/npm/node_modules/read-package-json/node_modules/glob/node_modules/minimatch/node_modules/brace-expansion
+node_modules/nyc/node_modules/brace-expansion
+
+braces  <3.0.3
+Severity: high
+Uncontrolled resource consumption in braces - https://github.com/advisories/GHSA-grv7-fg5c-xmjg
+fix available via `npm audit fix --force`
+Will install nodemon@3.1.14, which is a breaking change
+node_modules/braces
+node_modules/liftoff/node_modules/braces
+node_modules/nyc/node_modules/braces
+  chokidar  1.3.0 - 2.1.8
+  Depends on vulnerable versions of anymatch
+  Depends on vulnerable versions of braces
+  Depends on vulnerable versions of readdirp
+  node_modules/chokidar
+  node_modules/forever-monitor/node_modules/chokidar
+    forever-monitor  *
+    Depends on vulnerable versions of broadway
+    Depends on vulnerable versions of chokidar
+    node_modules/forever-monitor
+      forever  >=0.7.4
+      Depends on vulnerable versions of flatiron
+      Depends on vulnerable versions of forever-monitor
+      Depends on vulnerable versions of nconf
+      Depends on vulnerable versions of optimist
+      node_modules/forever
+    nodemon  1.3.5 - 2.0.16 || 2.0.18
+    Depends on vulnerable versions of chokidar
+    Depends on vulnerable versions of update-notifier
+    node_modules/nodemon
+  micromatch  <=4.0.7
+  Depends on vulnerable versions of braces
+  node_modules/liftoff/node_modules/micromatch
+  node_modules/micromatch
+  node_modules/nyc/node_modules/micromatch
+    anymatch  1.2.0 - 2.0.0
+    Depends on vulnerable versions of micromatch
+    node_modules/anymatch
+    findup-sync  <=3.0.0
+    Depends on vulnerable versions of glob
+    Depends on vulnerable versions of micromatch
+    node_modules/findup-sync
+    node_modules/liftoff/node_modules/findup-sync
+      grunt  *
+      Depends on vulnerable versions of findup-sync
+      Depends on vulnerable versions of glob
+      Depends on vulnerable versions of grunt-cli
+      Depends on vulnerable versions of grunt-legacy-util
+      Depends on vulnerable versions of js-yaml
+      Depends on vulnerable versions of minimatch
+      Depends on vulnerable versions of rimraf
+      node_modules/grunt
+      grunt-cli  <=1.3.2 || 1.4.1
+      Depends on vulnerable versions of findup-sync
+      Depends on vulnerable versions of liftoff
+      node_modules/grunt-cli
+      node_modules/grunt/node_modules/grunt-cli
+      liftoff  2.2.3 - 3.1.0
+      Depends on vulnerable versions of findup-sync
+      node_modules/liftoff
+    readdirp  2.2.0 - 2.2.1
+    Depends on vulnerable versions of micromatch
+    node_modules/readdirp
+    test-exclude  <=4.2.3
+    Depends on vulnerable versions of micromatch
+    node_modules/nyc/node_modules/test-exclude
+
+bson  <=1.1.3
+Severity: critical
+Deserialization of Untrusted Data in bson - https://github.com/advisories/GHSA-4jwp-vfvf-657p
+Deserialization of Untrusted Data in bson - https://github.com/advisories/GHSA-v8w9-2789-6hhr
+fix available via `npm audit fix --force`
+Will install mongodb@6.22.0, which is a breaking change
+node_modules/bson
+  mongodb-core  <=3.1.1
+  Depends on vulnerable versions of bson
+  node_modules/mongodb-core
+    mongodb  <=3.1.12
+    Depends on vulnerable versions of mongodb-core
+    node_modules/mongodb
+
+chownr  <1.1.0
+Time-of-check Time-of-use (TOCTOU) Race Condition in chownr - https://github.com/advisories/GHSA-c6rq-rjc2-86v2
+No fix available
+node_modules/npm/node_modules/chownr
+
+cookie  <0.7.0
+cookie accepts cookie name, path, and domain with out of bounds characters - https://github.com/advisories/GHSA-pxg6-pf52-xh8x
+fix available via `npm audit fix --force`
+Will install csurf@1.2.2, which is a breaking change
+node_modules/cookie
+  csurf  >=1.3.0
+  Depends on vulnerable versions of cookie
+  node_modules/csurf
+  express-session  1.0.1 - 1.18.1
+  Depends on vulnerable versions of cookie
+  Depends on vulnerable versions of on-headers
+  node_modules/express-session
+
+cross-spawn  <=6.0.7 || 7.0.0 - 7.1.0
+Severity: critical
+Regular Expression Denial of Service (ReDoS) in cross-spawn - https://github.com/advisories/GHSA-3xgq-45jj-v275
+Regular Expression Denial of Service (ReDoS) in cross-spawn - https://github.com/advisories/GHSA-3xgq-45jj-v275
+cross-spawn: Command injection on Windows when spawning batch files - https://github.com/advisories/GHSA-ghv9-86vm-4v8m
+cross-spawn: Command injection on Windows when spawning batch files - https://github.com/advisories/GHSA-ghv9-86vm-4v8m
+cross-spawn: Command injection on Windows when the command is not a plain program name or path - https://github.com/advisories/GHSA-w3gc-668g-rf8f
+cross-spawn: Command injection on Windows when the command is not a plain program name or path - https://github.com/advisories/GHSA-w3gc-668g-rf8f
+fix available via `npm audit fix --force`
+Will install nodemon@3.1.14, which is a breaking change
+node_modules/cross-env/node_modules/cross-spawn
+node_modules/cross-spawn
+node_modules/cypress/node_modules/cross-spawn
+node_modules/execa/node_modules/cross-spawn
+node_modules/nyc/node_modules/cross-spawn
+  execa  0.5.0 - 0.9.0
+  Depends on vulnerable versions of cross-spawn
+  node_modules/execa
+    term-size  1.0.0 - 1.2.0
+    Depends on vulnerable versions of execa
+    node_modules/term-size
+      boxen  1.2.0 - 3.2.0
+      Depends on vulnerable versions of term-size
+      node_modules/boxen
+        update-notifier  0.2.0 - 5.1.0
+        Depends on vulnerable versions of boxen
+        Depends on vulnerable versions of latest-version
+        node_modules/update-notifier
+  foreground-child  1.5.2 - 1.5.6
+  Depends on vulnerable versions of cross-spawn
+  node_modules/foreground-child
+  node_modules/nyc/node_modules/foreground-child
+
+debug  <=2.6.8 || 3.2.0 - 3.2.6 || 4.0.0 - 4.3.0
+Severity: high
+debug Inefficient Regular Expression Complexity vulnerability - https://github.com/advisories/GHSA-9vvw-cc9w-f27h
+Regular Expression Denial of Service in debug - https://github.com/advisories/GHSA-gxpj-cx7g-858c
+Regular Expression Denial of Service in debug - https://github.com/advisories/GHSA-gxpj-cx7g-858c
+Regular Expression Denial of Service in debug - https://github.com/advisories/GHSA-gxpj-cx7g-858c
+Depends on vulnerable versions of ms
+fix available via `npm audit fix --force`
+Will install mocha@11.8.0, which is a breaking change
+node_modules/@cypress/xvfb/node_modules/debug
+node_modules/connect/node_modules/debug
+node_modules/cypress/node_modules/debug
+node_modules/fsevents/node_modules/debug
+node_modules/mocha/node_modules/debug
+node_modules/nodemon/node_modules/debug
+node_modules/npm/node_modules/node-gyp/node_modules/path-array/node_modules/array-index/node_modules/debug
+node_modules/nyc/node_modules/debug
+node_modules/tiny-lr/node_modules/debug
+  connect  2.11.1 - 3.6.4
+  Depends on vulnerable versions of debug
+  Depends on vulnerable versions of finalhandler
+  node_modules/connect
+    helmet  0.3.0 - 3.20.1
+    Depends on vulnerable versions of connect
+    Depends on vulnerable versions of helmet-csp
+    node_modules/helmet
+  finalhandler  <=1.0.5
+  Depends on vulnerable versions of debug
+  node_modules/connect/node_modules/finalhandler
+  mocha  >=0.6.0
+  Depends on vulnerable versions of debug
+  Depends on vulnerable versions of diff
+  Depends on vulnerable versions of glob
+  Depends on vulnerable versions of growl
+  Depends on vulnerable versions of mkdirp
+  node_modules/mocha
+
+decode-uri-component  <=0.5.0
+Severity: high
+decode-uri-component vulnerable to Denial of Service (DoS) - https://github.com/advisories/GHSA-w573-4hg7-7wgq
+decode-uri-component: Denial of service via exponential decoding of malformed percent-encoded input - https://github.com/advisories/GHSA-vcc3-ghjq-m6fr
+decode-uri-component vulnerable to denial of service via quadratic replacement of percent-encoded runs - https://github.com/advisories/GHSA-qr28-fpjm-wq7f
+fix available via `npm audit fix`
+node_modules/decode-uri-component
+  source-map-resolve  >=0.5.1
+  Depends on vulnerable versions of decode-uri-component
+  node_modules/source-map-resolve
+
+diff  <=3.5.0
+Severity: high
+Regular Expression Denial of Service (ReDoS) - https://github.com/advisories/GHSA-h6ch-v84p-w6p9
+jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch - https://github.com/advisories/GHSA-73rr-hh4g-fpgx
+fix available via `npm audit fix --force`
+Will install mocha@11.8.0, which is a breaking change
+node_modules/diff
+  tap-mocha-reporter  >=0.0.4
+  Depends on vulnerable versions of diff
+  Depends on vulnerable versions of glob
+  node_modules/tap-mocha-reporter
+
+dot-prop  <4.2.1
+Severity: high
+dot-prop Prototype Pollution vulnerability - https://github.com/advisories/GHSA-ff7x-qrg7-qggm
+fix available via `npm audit fix`
+node_modules/dot-prop
+
+es5-ext  0.10.1 - 0.10.62
+es5-ext vulnerable to Regular Expression Denial of Service in `function#copy` and `function#toStringTokens` - https://github.com/advisories/GHSA-4gmj-3p3h-gm8h
+fix available via `npm audit fix`
+node_modules/npm/node_modules/node-gyp/node_modules/path-array/node_modules/array-index/node_modules/es6-symbol/node_modules/es5-ext
+
+
+extend  3.0.0 - 3.0.1
+Severity: moderate
+Prototype Pollution in extend - https://github.com/advisories/GHSA-qrmc-fj45-qfc2
+fix available via `npm audit fix`
+node_modules/npm/node_modules/request/node_modules/extend
+
+extract-zip  *
+Severity: critical
+extract-zip unvalidated symlink path traversal - https://github.com/advisories/GHSA-jmr9-qjv8-65gv
+extract-zip allows arbitrary file writes through symlink archive entries - https://github.com/advisories/GHSA-7pqw-9j4j-h8q3
+Depends on vulnerable versions of mkdirp
+fix available via `npm audit fix --force`
+Will install cypress@15.21.2, which is a breaking change
+node_modules/extract-zip
+
+form-data  <=2.5.5
+Severity: critical
+form-data uses unsafe random function in form-data for choosing boundary - https://github.com/advisories/GHSA-fjxv-7rqg-78g4
+form-data: CRLF injection in form-data via unescaped multipart field names and filenames - https://github.com/advisories/GHSA-hmw2-7cc7-3qxx
+Depends on vulnerable versions of mime
+No fix available
+node_modules/cypress/node_modules/form-data
+node_modules/form-data
+node_modules/grunt-retire/node_modules/form-data
+node_modules/npm/node_modules/request/node_modules/form-data
+node_modules/zaproxy/node_modules/form-data
+
+fsevents  <=1.2.12
+Severity: critical
+Malware in fsevents - https://github.com/advisories/GHSA-xv2f-5jw4-v95m
+Code injection in fsevents - https://github.com/advisories/GHSA-8r6j-v8pm-fqw3
+Depends on vulnerable versions of node-pre-gyp
+fix available via `npm audit fix`
+node_modules/fsevents
+
+fstream  <1.0.12
+Severity: high
+Arbitrary File Overwrite in fstream - https://github.com/advisories/GHSA-xf7w-r453-m56c
+No fix available
+node_modules/npm/node_modules/fstream
+
+getobject  0.1.0
+Severity: critical
+Prototype pollution in getobject - https://github.com/advisories/GHSA-957j-59c2-j692
+fix available via `npm audit fix`
+node_modules/getobject
+  grunt-legacy-util  <=2.0.0
+  Depends on vulnerable versions of getobject
+  node_modules/grunt-legacy-util
+
+glob  <=14.0.5
+Severity: high
+Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces - https://github.com/advisories/GHSA-c6wh-w8c3-cv3g
+Depends on vulnerable versions of minimatch
+No fix available
+node_modules/findup-sync/node_modules/glob
+node_modules/fsevents/node_modules/glob
+node_modules/glob
+node_modules/grunt/node_modules/glob
+node_modules/mocha/node_modules/glob
+node_modules/npm/node_modules/glob
+node_modules/npm/node_modules/init-package-json/node_modules/glob
+node_modules/npm/node_modules/read-package-json/node_modules/glob
+node_modules/nyc/node_modules/glob
+  cli  >=0.6.3
+  Depends on vulnerable versions of glob
+  node_modules/cli
+    jshint  0.5.0 || >=0.6.0
+    Depends on vulnerable versions of cli
+    Depends on vulnerable versions of lodash
+    Depends on vulnerable versions of minimatch
+    Depends on vulnerable versions of shelljs
+    node_modules/grunt-contrib-jshint/node_modules/jshint
+    node_modules/grunt-if/node_modules/jshint
+    node_modules/jshint
+      grunt-contrib-jshint  *
+      Depends on vulnerable versions of jshint
+      node_modules/grunt-contrib-jshint
+      node_modules/grunt-if/node_modules/grunt-contrib-jshint
+        grunt-if  >=0.1.1
+        Depends on vulnerable versions of grunt-contrib-clean
+        Depends on vulnerable versions of grunt-contrib-jshint
+        node_modules/grunt-if
+  globule  *
+  Depends on vulnerable versions of glob
+  Depends on vulnerable versions of minimatch
+  node_modules/globule
+    gaze  >=0.4.0
+    Depends on vulnerable versions of globule
+    node_modules/gaze
+      grunt-contrib-watch  >=0.5.0
+      Depends on vulnerable versions of gaze
+      node_modules/grunt-contrib-watch
+  init-package-json  <=6.0.0
+  Depends on vulnerable versions of glob
+  Depends on vulnerable versions of read-package-json
+  node_modules/npm/node_modules/init-package-json
+  js-beautify  >=1.8.9
+  Depends on vulnerable versions of glob
+  node_modules/js-beautify
+  read-package-json  *
+  Depends on vulnerable versions of glob
+  node_modules/npm/node_modules/read-package-json
+  node_modules/read-package-json
+    read-installed  *
+    Depends on vulnerable versions of read-package-json
+    node_modules/npm/node_modules/read-installed
+    node_modules/read-installed
+    read-package-tree  *
+    Depends on vulnerable versions of read-package-json
+    node_modules/npm/node_modules/read-package-tree
+  rimraf  2.3.0 - 3.0.2 || 4.2.0 - 6.1.3
+  Depends on vulnerable versions of glob
+  node_modules/fsevents/node_modules/rimraf
+  node_modules/npm/node_modules/rimraf
+  node_modules/nyc/node_modules/rimraf
+  node_modules/rimraf
+    fs-vacuum  >=1.2.8
+    Depends on vulnerable versions of rimraf
+    node_modules/npm/node_modules/fs-vacuum
+    grunt-contrib-clean  >=1.0.0
+    Depends on vulnerable versions of rimraf
+    node_modules/grunt-contrib-clean
+    istanbul-lib-report  <=1.0.0-alpha.3
+    Depends on vulnerable versions of rimraf
+    node_modules/nyc/node_modules/istanbul-lib-report
+    istanbul-lib-source-maps  <=4.0.0-alpha.5
+    Depends on vulnerable versions of rimraf
+    node_modules/nyc/node_modules/istanbul-lib-source-maps
+    node-pre-gyp  *
+    Depends on vulnerable versions of rimraf
+    Depends on vulnerable versions of tar
+    node_modules/fsevents/node_modules/node-pre-gyp
+    spawn-wrap  0.0.1 - 2.0.0
+    Depends on vulnerable versions of rimraf
+    node_modules/nyc/node_modules/spawn-wrap
+    tmp  <=0.2.5
+    Depends on vulnerable versions of rimraf
+    node_modules/cypress/node_modules/tmp
+    node_modules/tmp
+
+got  <11.8.5
+Severity: moderate
+Got allows a redirect to a UNIX socket - https://github.com/advisories/GHSA-pfrx-2q88-qq97
+fix available via `npm audit fix --force`
+Will install nodemon@3.1.14, which is a breaking change
+node_modules/got
+  package-json  <=6.5.0
+  Depends on vulnerable versions of got
+  node_modules/package-json
+    latest-version  0.2.0 - 5.1.0
+    Depends on vulnerable versions of package-json
+    node_modules/latest-version
+
+growl  <1.10.0
+Severity: critical
+Growl before 1.10.0 vulnerable to Command Injection - https://github.com/advisories/GHSA-qh2h-chj9-jffq
+fix available via `npm audit fix --force`
+Will install mocha@11.8.0, which is a breaking change
+node_modules/growl
+
+
+handlebars  <=4.7.9
+Severity: critical
+Arbitrary Code Execution in handlebars - https://github.com/advisories/GHSA-q2c6-c6pm-g3gh
+Prototype Pollution in handlebars - https://github.com/advisories/GHSA-g9r4-xpmj-mj65
+Denial of Service in handlebars - https://github.com/advisories/GHSA-f52g-6jhx-586p
+Remote code execution in handlebars when compiling templates - https://github.com/advisories/GHSA-f2jv-r9rf-7988
+Arbitrary Code Execution in Handlebars - https://github.com/advisories/GHSA-3cqr-58rm-57f8
+Prototype Pollution in handlebars - https://github.com/advisories/GHSA-q42p-pg8m-cqh6
+Regular Expression Denial of Service in Handlebars - https://github.com/advisories/GHSA-62gr-4qp9-h98f
+Arbitrary Code Execution in handlebars - https://github.com/advisories/GHSA-2cf5-4w76-r9qv
+Prototype Pollution in handlebars - https://github.com/advisories/GHSA-w457-6q6x-cgp9
+Prototype Pollution in handlebars - https://github.com/advisories/GHSA-765h-qjxv-5f44
+Handlebars.js has JavaScript Injection via AST Type Confusion by tampering @partial-block - https://github.com/advisories/GHSA-3mfm-83xf-c92r
+Handlebars.js has JavaScript Injection via AST Type Confusion - https://github.com/advisories/GHSA-2w6w-674q-4c4q
+Handlebars.js has Prototype Pollution Leading to XSS through Partial Template Injection - https://github.com/advisories/GHSA-2qvq-rjwj-gvw9
+Handlebars.js has a Property Access Validation Bypass in container.lookup - https://github.com/advisories/GHSA-442j-39wm-28r2
+Handlebars.js has JavaScript Injection via AST Type Confusion when passing an object as dynamic partial - https://github.com/advisories/GHSA-xhpv-hc6g-r9c6
+Handlebars.js has Denial of Service via Malformed Decorator Syntax in Template Compilation - https://github.com/advisories/GHSA-9cx6-37pm-9jff
+Handlebars.js has JavaScript Injection in CLI Precompiler via Unescaped Names and Options - https://github.com/advisories/GHSA-xjpj-3mr7-gcpf
+Handlebars: JavaScript Injection via Unsafe Inline Embedding of Precompiled Templates - https://github.com/advisories/GHSA-xw65-4hp5-5hc7
+Handlebars: JavaScript Injection via AST Type Confusion in compile (bypass of CVE-2026-33937) - https://github.com/advisories/GHSA-8r5x-fm3f-whwj
+Handlebars: JavaScript Injection via Own Property Check Bypass - https://github.com/advisories/GHSA-p8wg-vrv2-v86f
+Depends on vulnerable versions of optimist
+fix available via `npm audit fix`
+node_modules/nyc/node_modules/handlebars
+
+hawk  <=9.0.0
+Severity: high
+Regular Expression Denial of Service in hawk - https://github.com/advisories/GHSA-jcpv-g9rr-qxrc
+Uncontrolled Resource Consumption in Hawk - https://github.com/advisories/GHSA-44pw-h2cw-w3vq
+Depends on vulnerable versions of boom
+Depends on vulnerable versions of cryptiles
+Depends on vulnerable versions of hoek
+Depends on vulnerable versions of sntp
+No fix available
+node_modules/hawk
+node_modules/npm/node_modules/request/node_modules/hawk
+node_modules/zaproxy/node_modules/hawk
+
+helmet-csp  1.2.2 - 2.9.0
+Severity: moderate
+Configuration Override in helmet-csp - https://github.com/advisories/GHSA-c3m8-x3cg-qm2c
+fix available via `npm audit fix`
+node_modules/helmet-csp
+
+hoek  *
+Severity: high
+hoek subject to prototype pollution via the clone function. - https://github.com/advisories/GHSA-c429-5p7v-vgjp
+Prototype Pollution in hoek - https://github.com/advisories/GHSA-jp4x-w63m-7wgm
+No fix available
+node_modules/hoek
+node_modules/npm/node_modules/request/node_modules/hawk/node_modules/hoek
+node_modules/zaproxy/node_modules/hoek
+  boom  *
+  Depends on vulnerable versions of hoek
+  node_modules/boom
+  node_modules/npm/node_modules/request/node_modules/hawk/node_modules/boom
+  node_modules/zaproxy/node_modules/boom
+    cryptiles  *
+    Depends on vulnerable versions of boom
+    node_modules/cryptiles
+    node_modules/npm/node_modules/request/node_modules/hawk/node_modules/cryptiles
+    node_modules/zaproxy/node_modules/cryptiles
+  sntp  0.0.0 || >=0.1.1
+  Depends on vulnerable versions of hoek
+  node_modules/npm/node_modules/request/node_modules/hawk/node_modules/sntp
+  node_modules/sntp
+  node_modules/zaproxy/node_modules/sntp
+
+hosted-git-info  <2.8.9
+Severity: moderate
+Regular Expression Denial of Service in hosted-git-info - https://github.com/advisories/GHSA-43f8-2h32-f4cj
+No fix available
+node_modules/hosted-git-info
+node_modules/npm/node_modules/hosted-git-info
+node_modules/nyc/node_modules/hosted-git-info
+
+i  <0.3.7
+Severity: high
+inflect vulnerable to Inefficient Regular Expression Complexity - https://github.com/advisories/GHSA-x55w-vjjp-222r
+fix available via `npm audit fix`
+node_modules/i
+
+ini  <1.3.6
+Severity: high
+ini before 1.3.6 vulnerable to Prototype Pollution via ini.parse - https://github.com/advisories/GHSA-qqgx-2p2h-9c37
+No fix available
+node_modules/fsevents/node_modules/ini
+node_modules/ini
+node_modules/npm/node_modules/ini
+
+is-my-json-valid  2.0.0 - 2.20.5
+Severity: moderate
+Regular expression deinal of service (ReDoS) in is-my-json-valid - https://github.com/advisories/GHSA-4hpf-3wq7-5rpr
+Depends on vulnerable versions of jsonpointer
+fix available via `npm audit fix`
+node_modules/is-my-json-valid
+node_modules/npm/node_modules/request/node_modules/har-validator/node_modules/is-my-json-valid
+
+js-yaml  <=3.15.1
+Severity: high
+Denial of Service in js-yaml - https://github.com/advisories/GHSA-2pr6-76vf-7546
+Code Injection in js-yaml - https://github.com/advisories/GHSA-8j8c-7jfh-h6hx
+js-yaml has prototype pollution in merge (<<) - https://github.com/advisories/GHSA-mh29-5h37-fv8m
+JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases - https://github.com/advisories/GHSA-h67p-54hq-rp68
+js-yaml: YAML merge-key chains can force quadratic CPU consumption - https://github.com/advisories/GHSA-52cp-r559-cp3m
+JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported - https://github.com/advisories/GHSA-5p4m-2wfm-xmqj
+js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources - https://github.com/advisories/GHSA-2883-xcg3-v3hh
+fix available via `npm audit fix`
+node_modules/coveralls/node_modules/js-yaml
+node_modules/js-yaml
+
+json-schema  <0.4.0
+Severity: critical
+json-schema is vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-896r-f27r-55mw
+fix available via `npm audit fix`
+node_modules/json-schema
+node_modules/npm/node_modules/request/node_modules/http-signature/node_modules/jsprim/node_modules/json-schema
+  jsprim  0.3.0 - 1.4.1 || 2.0.0 - 2.0.1
+  Depends on vulnerable versions of json-schema
+  node_modules/jsprim
+  node_modules/npm/node_modules/request/node_modules/http-signature/node_modules/jsprim
+
+jsonpointer  <5.0.0
+Severity: moderate
+Prototype Pollution in node-jsonpointer - https://github.com/advisories/GHSA-282f-qqgm-c34q
+fix available via `npm audit fix`
+node_modules/jsonpointer
+node_modules/npm/node_modules/request/node_modules/har-validator/node_modules/is-my-json-valid/node_modules/jsonpointer
+
+kind-of  6.0.0 - 6.0.2
+Severity: high
+Validation Bypass in kind-of - https://github.com/advisories/GHSA-6c8f-qphg-qjgp
+fix available via `npm audit fix`
+node_modules/base/node_modules/kind-of
+node_modules/define-property/node_modules/kind-of
+node_modules/extglob/node_modules/kind-of
+node_modules/liftoff/node_modules/kind-of
+node_modules/make-iterator/node_modules/kind-of
+node_modules/micromatch/node_modules/kind-of
+node_modules/nanomatch/node_modules/kind-of
+node_modules/snapdragon-node/node_modules/kind-of
+
+lodash  <=4.17.23
+Severity: critical
+Prototype Pollution in lodash - https://github.com/advisories/GHSA-fvqr-27wr-82fm
+Command Injection in lodash - https://github.com/advisories/GHSA-35jh-r3h4-6jhm
+Prototype Pollution in lodash - https://github.com/advisories/GHSA-4xc9-xhrj-v574
+Prototype Pollution in lodash - https://github.com/advisories/GHSA-jf85-cpcp-j695
+Prototype Pollution in lodash - https://github.com/advisories/GHSA-p6mc-m468-83gw
+Regular Expression Denial of Service (ReDoS) in lodash - https://github.com/advisories/GHSA-29mw-wpgm-hmr9
+Regular Expression Denial of Service (ReDoS) in lodash - https://github.com/advisories/GHSA-x5rq-j2xg-h7qm
+lodash vulnerable to Code Injection via `_.template` imports key names - https://github.com/advisories/GHSA-r5fr-rjxr-66jc
+Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions - https://github.com/advisories/GHSA-xxjr-mmjv-4gpg
+No fix available
+node_modules/grunt-contrib-jshint/node_modules/lodash
+node_modules/grunt-env/node_modules/lodash
+node_modules/jshint/node_modules/lodash
+node_modules/lodash
+node_modules/nyc/node_modules/lodash
+node_modules/zaproxy/node_modules/lodash
+
+marked  <=4.0.9
+Severity: high
+Marked vulnerable to XSS from data URIs - https://github.com/advisories/GHSA-7px7-7xjx-hxm8
+Sanitization bypass using HTML Entities in marked - https://github.com/advisories/GHSA-vfvf-mqq8-rwqc
+Regular Expression Denial of Service in marked - https://github.com/advisories/GHSA-x5pg-88wf-qq4p
+Inefficient Regular Expression Complexity in marked - https://github.com/advisories/GHSA-rrrm-qjm4-v8hf
+Inefficient Regular Expression Complexity in marked - https://github.com/advisories/GHSA-5v2h-r2cx-5xgj
+Marked allows Regular Expression Denial of Service (ReDoS) attacks - https://github.com/advisories/GHSA-p9wx-2529-fp83
+fix available via `npm audit fix --force`
+Will install marked@0.3.19, which is outside the stated dependency range
+node_modules/marked
+
+
+mime  <1.4.1
+Severity: high
+mime Regular Expression Denial of Service when MIME lookup performed on untrusted user input - https://github.com/advisories/GHSA-wrvr-8mpx-r7pp
+No fix available
+node_modules/zaproxy/node_modules/mime
+
+minimatch  <=3.1.3
+Severity: high
+Regular Expression Denial of Service in minimatch - https://github.com/advisories/GHSA-hxm2-r34f-qmc5
+minimatch ReDoS vulnerability - https://github.com/advisories/GHSA-f8q6-p94x-37v3
+minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern - https://github.com/advisories/GHSA-3ppc-4f35-3m26
+minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments - https://github.com/advisories/GHSA-7r86-cg39-jmmj
+minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions - https://github.com/advisories/GHSA-23c5-xmqv-rm74
+No fix available
+node_modules/fsevents/node_modules/minimatch
+node_modules/minimatch
+node_modules/mocha/node_modules/minimatch
+node_modules/npm/node_modules/fstream-npm/node_modules/fstream-ignore/node_modules/minimatch
+node_modules/npm/node_modules/glob/node_modules/minimatch
+node_modules/npm/node_modules/init-package-json/node_modules/glob/node_modules/minimatch
+node_modules/npm/node_modules/node-gyp/node_modules/minimatch
+node_modules/npm/node_modules/read-package-json/node_modules/glob/node_modules/minimatch
+node_modules/nyc/node_modules/minimatch
+
+minimist  <=0.2.3 || 1.0.0 - 1.2.5
+Severity: critical
+Prototype Pollution in minimist - https://github.com/advisories/GHSA-vh95-rmgr-6w4m
+Prototype Pollution in minimist - https://github.com/advisories/GHSA-vh95-rmgr-6w4m
+Prototype Pollution in minimist - https://github.com/advisories/GHSA-xvch-5gv4-984h
+Prototype Pollution in minimist - https://github.com/advisories/GHSA-xvch-5gv4-984h
+fix available via `npm audit fix --force`
+Will install forever@4.0.3, which is a breaking change
+node_modules/coveralls/node_modules/minimist
+node_modules/cypress/node_modules/minimist
+node_modules/fsevents/node_modules/minimist
+node_modules/fsevents/node_modules/rc/node_modules/minimist
+node_modules/meow/node_modules/minimist
+node_modules/minimist
+node_modules/mkdirp/node_modules/minimist
+node_modules/npm/node_modules/mkdirp/node_modules/minimist
+node_modules/nyc/node_modules/detect-indent/node_modules/minimist
+node_modules/nyc/node_modules/minimist
+node_modules/prettyjson/node_modules/minimist
+node_modules/rc/node_modules/minimist
+  mkdirp  0.4.1 - 0.5.1
+  Depends on vulnerable versions of minimist
+  node_modules/fsevents/node_modules/mkdirp
+  node_modules/mkdirp
+  node_modules/npm/node_modules/mkdirp
+  node_modules/nyc/node_modules/mkdirp
+  optimist  >=0.6.0
+  Depends on vulnerable versions of minimist
+  node_modules/broadway/node_modules/optimist
+  node_modules/flatiron/node_modules/optimist
+  node_modules/nyc/node_modules/optimist
+  node_modules/optimist
+    flatiron  >=0.1.3
+    Depends on vulnerable versions of broadway
+    Depends on vulnerable versions of optimist
+    node_modules/flatiron
+    nconf  <=0.11.3
+    Depends on vulnerable versions of optimist
+    node_modules/broadway/node_modules/nconf
+    node_modules/nconf
+      broadway  <=0.3.6
+      Depends on vulnerable versions of nconf
+      node_modules/broadway
+
+mixin-deep  <1.3.2
+Severity: critical
+Prototype Pollution in mixin-deep - https://github.com/advisories/GHSA-fhjf-83wg-r2j9
+fix available via `npm audit fix`
+node_modules/mixin-deep
+
+moment  <=2.29.3
+Severity: high
+Path Traversal: 'dir/../../filename' in moment.locale - https://github.com/advisories/GHSA-8hfj-j24r-96c4
+Moment.js vulnerable to Inefficient Regular Expression Complexity - https://github.com/advisories/GHSA-wc69-rhjr-hc9g
+fix available via `npm audit fix --force`
+Will install cypress@15.21.2, which is a breaking change
+node_modules/moment
+
+
+ms  <2.0.0
+Severity: moderate
+Vercel ms Inefficient Regular Expression Complexity vulnerability - https://github.com/advisories/GHSA-w9mr-4mfr-499f
+fix available via `npm audit fix --force`
+Will install mocha@11.8.0, which is a breaking change
+node_modules/connect/node_modules/ms
+node_modules/mocha/node_modules/ms
+node_modules/npm/node_modules/node-gyp/node_modules/path-array/node_modules/array-index/node_modules/debug/node_modules/ms
+node_modules/nyc/node_modules/ms
+
+
+
+npm-user-validate  <=1.0.0
+Severity: high
+Regular Expression Denial of Service in npm-user-validate - https://github.com/advisories/GHSA-xgh6-85xh-479p
+Regular expression denial of service in npm-user-validate - https://github.com/advisories/GHSA-pw54-mh39-w3hc
+No fix available
+node_modules/npm/node_modules/npm-user-validate
+
+on-headers  <1.1.0
+on-headers is vulnerable to http response header manipulation - https://github.com/advisories/GHSA-76c9-3jph-rj3q
+fix available via `npm audit fix`
+node_modules/on-headers
+
+path-parse  <1.0.7
+Severity: moderate
+Regular Expression Denial of Service in path-parse - https://github.com/advisories/GHSA-hj48-42vr-x3v9
+fix available via `npm audit fix`
+node_modules/nyc/node_modules/path-parse
+
+path-to-regexp  <=0.1.12
+Severity: high
+path-to-regexp outputs backtracking regular expressions - https://github.com/advisories/GHSA-9wv6-86v2-598j
+path-to-regexp contains a ReDoS - https://github.com/advisories/GHSA-rhx6-c78j-4q9w
+path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters - https://github.com/advisories/GHSA-37ch-88jc-xwx2
+fix available via `npm audit fix`
+node_modules/path-to-regexp
+
+proxy-addr  1.1.0 - 2.0.7
+Severity: critical
+proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet - https://github.com/advisories/GHSA-jqcg-44mw-7w3h
+fix available via `npm audit fix`
+node_modules/proxy-addr
+
+qs  <=6.15.5
+Severity: high
+Prototype Pollution Protection Bypass in qs - https://github.com/advisories/GHSA-gqgv-6jq5-jjj9
+Prototype Pollution Protection Bypass in qs - https://github.com/advisories/GHSA-gqgv-6jq5-jjj9
+Denial-of-Service Extended Event Loop Blocking in qs - https://github.com/advisories/GHSA-f9cm-p3w6-xvr3
+Denial-of-Service Memory Exhaustion in qs - https://github.com/advisories/GHSA-jjv7-qpx3-h62q
+qs vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-hrpp-h998-j3pp
+qs vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-hrpp-h998-j3pp
+qs vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-hrpp-h998-j3pp
+qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion - https://github.com/advisories/GHSA-6rw7-vpxm-498p
+qs: Denial of Service via Attacker Controlled isBuffer - https://github.com/advisories/GHSA-4mjr-xmp4-gh2g
+No fix available
+node_modules/grunt-retire/node_modules/qs
+node_modules/npm/node_modules/request/node_modules/qs
+node_modules/qs
+node_modules/request/node_modules/qs
+node_modules/zaproxy/node_modules/qs
+
+randomatic  <3.0.0
+Severity: moderate
+Cryptographically Weak PRNG in randomatic - https://github.com/advisories/GHSA-6g33-f262-xjp4
+fix available via `npm audit fix`
+node_modules/nyc/node_modules/randomatic
+  fill-range  1.0.0 - 2.2.3
+  Depends on vulnerable versions of randomatic
+  node_modules/nyc/node_modules/fill-range
+
+
+semver  <=5.7.2
+Severity: high
+semver vulnerable to Regular Expression Denial of Service - https://github.com/advisories/GHSA-c2qf-rxjj-qqgw
+node-semver has Regular Expression Denial of Service (ReDoS) in range parsing - https://github.com/advisories/GHSA-rfgr-cjwv-66j6
+No fix available
+node_modules/fsevents/node_modules/semver
+node_modules/npm/node_modules/semver
+node_modules/nyc/node_modules/semver
+node_modules/semver
+
+send  <0.19.0
+send vulnerable to template injection that can lead to XSS - https://github.com/advisories/GHSA-m6fv-jmcg-4jfg
+fix available via `npm audit fix`
+node_modules/send
+  serve-static  <=1.16.0
+  Depends on vulnerable versions of send
+  node_modules/serve-static
+
+
+set-value  <=2.0.0
+Severity: critical
+Prototype Pollution in set-value - https://github.com/advisories/GHSA-4jqc-8m5r-9rpr
+Prototype Pollution in set-value - https://github.com/advisories/GHSA-4g88-fppr-53pp
+fix available via `npm audit fix`
+node_modules/set-value
+node_modules/union-value/node_modules/set-value
+  union-value  <=1.0.0 || 2.0.0
+  Depends on vulnerable versions of set-value
+  node_modules/union-value
+
+shelljs  <=0.8.4
+Severity: high
+Improper Privilege Management in shelljs - https://github.com/advisories/GHSA-64g7-mvw6-v9qj
+Improper Privilege Management in shelljs - https://github.com/advisories/GHSA-4rq4-32rv-6wp6
+No fix available
+node_modules/shelljs
+
+sshpk  <1.13.2
+Severity: high
+Regular Expression Denial of Service in sshpk - https://github.com/advisories/GHSA-2m39-62fm-q8r3
+fix available via `npm audit fix`
+node_modules/npm/node_modules/request/node_modules/http-signature/node_modules/sshpk
+
+stringstream  <0.0.6
+Severity: moderate
+Out-of-bounds Read in stringstream - https://github.com/advisories/GHSA-mf6x-7mm4-x2g7
+fix available via `npm audit fix`
+node_modules/npm/node_modules/request/node_modules/stringstream
+
+swig  *
+Severity: critical
+Arbitrary local file read vulnerability during template rendering  - https://github.com/advisories/GHSA-2rq5-699j-x7p6
+Depends on vulnerable versions of optimist
+Depends on vulnerable versions of uglify-js
+No fix available
+node_modules/swig
+
+tar  <=8.0.1
+Severity: critical
+Arbitrary File Creation/Overwrite due to insufficient absolute path sanitization - https://github.com/advisories/GHSA-3jfq-g458-7qm9
+Arbitrary File Creation/Overwrite due to insufficient absolute path sanitization - https://github.com/advisories/GHSA-3jfq-g458-7qm9
+Arbitrary File Creation/Overwrite on Windows via insufficient relative path sanitization - https://github.com/advisories/GHSA-5955-9wpr-37jh
+Arbitrary File Overwrite in tar - https://github.com/advisories/GHSA-j44m-qm6p-hp7m
+Arbitrary File Creation/Overwrite via insufficient symlink protection due to directory cache poisoning - https://github.com/advisories/GHSA-r628-mhmh-qjhw
+Arbitrary File Creation/Overwrite via insufficient symlink protection due to directory cache poisoning using symbolic links - https://github.com/advisories/GHSA-9r2w-394v-53qc
+Arbitrary File Creation/Overwrite via insufficient symlink protection due to directory cache poisoning using symbolic links - https://github.com/advisories/GHSA-qq89-hq3f-393p
+Denial of service while parsing a tar file due to lack of folders count validation - https://github.com/advisories/GHSA-f5x3-32g6-xq36
+node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal - https://github.com/advisories/GHSA-34x7-hfp2-rc4v
+node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization - https://github.com/advisories/GHSA-8qq5-rm4j-mr97
+Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction - https://github.com/advisories/GHSA-83g3-92jg-28cx
+tar has Hardlink Path Traversal via Drive-Relative Linkpath - https://github.com/advisories/GHSA-qffp-2rhf-9h96
+node-tar Symlink Path Traversal via Drive-Relative Linkpath - https://github.com/advisories/GHSA-9ppj-qmqm-q256
+Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS - https://github.com/advisories/GHSA-r6q2-hw4h-h46w
+node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling) - https://github.com/advisories/GHSA-vmf3-w455-68vh
+node-tar: Process crash via PAX numeric path type confusion - https://github.com/advisories/GHSA-w8wr-v893-vjvp
+node-tar: Decompression/parse DoS via unlimited input - https://github.com/advisories/GHSA-23hp-3jrh-7fpw
+node-tar: Negative tar entry size causes infinite loop in archive replace - https://github.com/advisories/GHSA-8x88-c5mf-7j5w
+node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records - https://github.com/advisories/GHSA-gvwx-54wh-qm9j
+node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection - https://github.com/advisories/GHSA-r292-9mhp-454m
+node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check) - https://github.com/advisories/GHSA-mhqm-9wj8-w7r4
+node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential - https://github.com/advisories/GHSA-hqgx-p3r3-2cfg
+node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory - https://github.com/advisories/GHSA-gvrf-jx37-rjv5
+node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes - https://github.com/advisories/GHSA-wpwg-r92p-fjjh
+node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies - https://github.com/advisories/GHSA-qv2w-fc3h-pm27
+node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows) - https://github.com/advisories/GHSA-mpg7-vg3p-wc3m
+node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation - https://github.com/advisories/GHSA-ffhw-4r4q-5cwv
+node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping - https://github.com/advisories/GHSA-7c32-79xj-j3jp
+node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill - https://github.com/advisories/GHSA-xm6h-2993-3ch9
+node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound - https://github.com/advisories/GHSA-9hmx-4f52-v64x
+node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio - https://github.com/advisories/GHSA-9239-v992-p74f
+node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS - https://github.com/advisories/GHSA-5qxq-cgm8-6j7r
+node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS - https://github.com/advisories/GHSA-343g-5v7x-x325
+No fix available
+node_modules/fsevents/node_modules/tar
+node_modules/npm/node_modules/tar
+
+
+tough-cookie  <=4.1.2
+Severity: high
+ReDoS via long string of semicolons in tough-cookie - https://github.com/advisories/GHSA-qhv9-728r-6jqg
+Regular Expression Denial of Service in tough-cookie - https://github.com/advisories/GHSA-g7q5-pjjr-gqvp
+tough-cookie Prototype Pollution vulnerability - https://github.com/advisories/GHSA-72xf-g2v4-qvf3
+No fix available
+node_modules/cypress/node_modules/tough-cookie
+node_modules/grunt-retire/node_modules/tough-cookie
+node_modules/npm/node_modules/request/node_modules/tough-cookie
+node_modules/tough-cookie
+
+trim-newlines  <3.0.1
+Severity: high
+Uncontrolled Resource Consumption in trim-newlines - https://github.com/advisories/GHSA-7p7h-4mm5-852v
+fix available via `npm audit fix`
+node_modules/trim-newlines
+  meow  3.4.0 - 5.0.0
+  Depends on vulnerable versions of trim-newlines
+  node_modules/meow
+
+tunnel-agent  <0.6.0
+Severity: moderate
+Memory Exposure in tunnel-agent - https://github.com/advisories/GHSA-xc7v-wxcw-j472
+No fix available
+node_modules/npm/node_modules/request/node_modules/tunnel-agent
+node_modules/tunnel-agent
+
+uglify-js  <2.6.0
+Severity: high
+Regular Expression Denial of Service in uglify-js - https://github.com/advisories/GHSA-c9f4-xj24-8jqx
+No fix available
+node_modules/uglify-js
+
+undefsafe  <2.0.3
+Severity: moderate
+Prototype Pollution in undefsafe - https://github.com/advisories/GHSA-332q-7ff2-57h2
+fix available via `npm audit fix`
+node_modules/undefsafe
+
+underscore  <=1.13.7
+Severity: critical
+Arbitrary Code Execution in underscore - https://github.com/advisories/GHSA-cf4h-3jhx-xvhq
+Underscore has unlimited recursion in _.flatten and _.isEqual, potential for DoS attack - https://github.com/advisories/GHSA-qpx9-hpmf-5gmw
+fix available via `npm audit fix --force`
+Will install grunt-retire@0.1.0, which is a breaking change
+node_modules/retire/node_modules/underscore
+node_modules/underscore
+
+uuid  <11.1.1
+Severity: moderate
+uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided - https://github.com/advisories/GHSA-w5hq-g745-h8pq
+No fix available
+node_modules/uuid
+
+websocket-driver  <=0.8.2
+Severity: critical
+websocket-driver: Resource limit bypass via message compression - https://github.com/advisories/GHSA-mp7j-qc5w-4988
+websocket-driver: Message corruption via abuse of protocol length headers - https://github.com/advisories/GHSA-xv26-6w52-cph6
+websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header - https://github.com/advisories/GHSA-c4gv-fww2-jp3r
+websocket-driver: Message corruption and denial of service triggered by crafted client message - https://github.com/advisories/GHSA-v36f-rjg3-3v46
+websocket-driver: Denial of service triggered by client sending a single pong frame - https://github.com/advisories/GHSA-9g4r-f5gq-qjrr
+websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames - https://github.com/advisories/GHSA-7487-9gcw-9w8w
+websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed - https://github.com/advisories/GHSA-v674-7268-hvqh
+websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads - https://github.com/advisories/GHSA-j7r2-xppq-m353
+websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers - https://github.com/advisories/GHSA-mxfr-rg9v-vp3c
+websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame - https://github.com/advisories/GHSA-pgmr-8h6h-x8vv
+fix available via `npm audit fix`
+node_modules/websocket-driver
+
+websocket-extensions  <0.1.4
+Severity: high
+Regular Expression Denial of Service in websocket-extensions (NPM package) - https://github.com/advisories/GHSA-g78m-2chm-r7qv
+fix available via `npm audit fix`
+node_modules/websocket-extensions
+
+ws  <=5.2.7
+Severity: high
+ws: Memory exhaustion DoS from tiny fragments and data chunks - https://github.com/advisories/GHSA-96hv-2xvq-fx4p
+ws: Memory exhaustion DoS via unbounded automatic pong responses - https://github.com/advisories/GHSA-37g9-w4hg-h9qr
+fix available via `npm audit fix`
+node_modules/ws
+
+xml2js  <0.5.0
+Severity: moderate
+xml2js is vulnerable to prototype pollution - https://github.com/advisories/GHSA-776f-qx25-q3cc
+fix available via `npm audit fix`
+node_modules/xml2js
+
+y18n  <3.2.2
+Severity: high
+Prototype Pollution in y18n - https://github.com/advisories/GHSA-c4w7-xm78-47vh
+fix available via `npm audit fix`
+node_modules/nyc/node_modules/y18n
+node_modules/y18n
+
+yargs-parser  <=5.0.0
+Severity: moderate
+yargs-parser Vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-p9pc-299p-vxgp
+fix available via `npm audit fix`
+node_modules/nyc/node_modules/yargs-parser
+  yargs  4.0.0-alpha1 - 7.0.0-alpha.3 || 7.1.1
+  Depends on vulnerable versions of yargs-parser
+  node_modules/nyc/node_modules/yargs
+
+158 vulnerabilities (8 low, 47 moderate, 63 high, 40 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
