@@ -1,0 +1,4 @@
+NAME                   IMAGE                COMMAND                  SERVICE     CREATED          STATUS          PORTS
+nodegoat-forwarder-1   nodegoat-forwarder   "socat TCP-LISTEN:40…"   forwarder   15 minutes ago   Up 15 minutes   127.0.0.1:4000->4000/tcp
+nodegoat-mongo-1       mongo:4.4            "docker-entrypoint.s…"   mongo       15 minutes ago   Up 15 minutes   27017/tcp
+nodegoat-web-1         nodegoat-web         "docker-entrypoint.s…"   web         15 minutes ago   Up 15 minutes   4000/tcp

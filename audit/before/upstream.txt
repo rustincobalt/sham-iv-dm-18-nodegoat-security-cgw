@@ -1,0 +1,7 @@
+
+Project: OWASP NodeGoat
+Repository: https://github.com/OWASP/NodeGoat
+Application version: 1.3.0
+Audit profile: Security Misconfiguration
+Assignment variant: 18
+Upstream commit: c5cb68a7084e4ae7dcc60e6a98768720a81841e8

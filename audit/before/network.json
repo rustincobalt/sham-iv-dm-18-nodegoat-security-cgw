@@ -1,0 +1,71 @@
+[
+    {
+        "Name": "nodegoat_isolated",
+        "Id": "865479ff3e5af113a47dee6b719a47438fa2472e890d3e2c4a9850035ba578b2",
+        "Created": "2026-12-18T16:37:42.221107554Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.19.0.0/16",
+                    "Gateway": "172.19.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "9cf127627c0b2da8e60d82054a08cb0bce7a3f26ba604242776e43ab0bd2392c",
+            "com.docker.compose.network": "isolated",
+            "com.docker.compose.project": "nodegoat",
+            "com.docker.compose.version": "5.8.1"
+        },
+        "Containers": {
+            "271245ccb332db6da58602765524539e01fad4ac1dfa8e04edf2a68eb573ed96": {
+                "Name": "nodegoat-forwarder-1",
+                "EndpointID": "2e1868ca5d88edafb29fcd6fbc993e50fa67f9fc6a9c36f6a4c58434431fe196",
+                "MacAddress": "3a:ca:77:d9:e9:0f",
+                "IPv4Address": "172.19.0.4/16",
+                "IPv6Address": ""
+            },
+            "ce201a4791d5f422bda3319afbd9dcbb413d52be31b67955bb83f167979f4bb9": {
+                "Name": "nodegoat-mongo-1",
+                "EndpointID": "767578a12bd4effda4c93423decf4f67c85b3c1233e2cad422134f3953d268f8",
+                "MacAddress": "86:70:7c:7d:82:47",
+                "IPv4Address": "172.19.0.2/16",
+                "IPv6Address": ""
+            },
+            "db688effc82e76b885fa5b4fbb69c2be5eb9f0e6fe608704de90ee6a8cfc32d0": {
+                "Name": "nodegoat-web-1",
+                "EndpointID": "21b750f63701a14a6ef4004bbd867163f6f02ca5abaf7bb72277c49d2b25a1f3",
+                "MacAddress": "ba:6d:d2:c6:b8:e7",
+                "IPv4Address": "172.19.0.3/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.19.0.0/16": {
+                        "IPsInUse": 6,
+                        "DynamicIPsAvailable": 65530
+                    }
+                }
+            }
+        }
+    }
+]

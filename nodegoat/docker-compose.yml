@@ -1,0 +1,43 @@
+
+services:
+  web:
+    build: .
+    environment:
+      NODE_ENV:
+      MONGODB_URI: mongodb://mongo:27017/nodegoat
+    command: sh -c "until nc -z -w 2 mongo 27017 && echo 'mongo is ready for connections' && node artifacts/db-reset.js && npm start; do sleep 2; done"
+    networks:
+      - isolated
+
+  mongo:
+    image: mongo:4.4
+    user: mongodb
+    expose:
+      - 27017
+    networks:
+      - isolated
+
+  forwarder:
+    build: ./forwarder
+    command: TCP-LISTEN:4000,fork,reuseaddr TCP:web:4000
+    ports:
+      - "127.0.0.1:4000:4000"
+    networks:
+      - frontend
+      - isolated
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    sysctls:
+      net.ipv4.ip_forward: "0"
+    depends_on:
+      - web
+
+networks:
+  frontend:
+    driver: bridge
+
+  isolated:
+    driver: bridge
+    internal: true

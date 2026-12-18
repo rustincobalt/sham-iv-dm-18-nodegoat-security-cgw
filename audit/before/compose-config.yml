@@ -1,0 +1,57 @@
+name: nodegoat
+services:
+  forwarder:
+    cap_drop:
+      - ALL
+    command:
+      - TCP-LISTEN:4000,fork,reuseaddr
+      - TCP:web:4000
+    networks:
+      frontend: null
+      isolated: null
+    security_opt:
+      - no-new-privileges:true
+    sysctls:
+      net.ipv4.ip_forward: "0"
+    build:
+      context: C:\Bovvan\SE\Programming\sham-iv-dm-18-nodegoat-security-cgw\nodegoat\forwarder
+      dockerfile: Dockerfile
+    depends_on:
+      web:
+        condition: service_started
+        required: true
+    ports:
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 4000
+        published: "4000"
+        protocol: tcp
+  mongo:
+    image: mongo:4.4
+    networks:
+      isolated: null
+    user: mongodb
+    expose:
+      - "27017"
+  web:
+    command:
+      - sh
+      - -c
+      - until nc -z -w 2 mongo 27017 && echo 'mongo is ready for connections' && node
+        artifacts/db-reset.js && npm start; do sleep 2; done
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/nodegoat
+      NODE_ENV: null
+    networks:
+      isolated: null
+    build:
+      context: C:\Bovvan\SE\Programming\sham-iv-dm-18-nodegoat-security-cgw\nodegoat
+      dockerfile: Dockerfile
+networks:
+  frontend:
+    name: nodegoat_frontend
+    driver: bridge
+  isolated:
+    name: nodegoat_isolated
+    driver: bridge
+    internal: true
