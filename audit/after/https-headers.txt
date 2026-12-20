@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+X-Frame-Options: DENY
+Content-Security-Policy: frame-ancestors 'none'
+X-Content-Type-Options: nosniff
+Cache-Control: no-store
+Content-Type: text/html; charset=utf-8
+Content-Length: 7054
+ETag: W/"1b8e-OkcN/isDmJkMNLKxMXVCpq8lV6E"
+Date: Sun, 20 Dec 2026 15:21:45 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

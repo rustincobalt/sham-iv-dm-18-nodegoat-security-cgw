@@ -1,0 +1,7 @@
+PASS V01 Default credentials rejected; generated credentials work
+PASS V02 Clickjacking protection and no X-Powered-By
+PASS V03 TLS and secure session cookie
+PASS V04 Missing or known old session secret fails closed
+PASS V05 Startup logs do not disclose configuration or passwords
+PASS V06 MongoDB requires authentication; app role is restricted
+6/6 regression tests passed

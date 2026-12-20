@@ -1,15 +1,10 @@
-const _ = require("underscore");
-const path = require("path");
-const util = require("util");
+"use strict";
 
-const finalEnv = process.env.NODE_ENV || "development";
-
-const allConf = require(path.resolve(__dirname + "/../config/env/all.js"));
-const envConf = require(path.resolve(__dirname + "/../config/env/" + finalEnv.toLowerCase() + ".js")) || {};
-
-const config = { ...allConf, ...envConf };
-
-console.log(`Current Config:`);
-console.log(util.inspect(config, false, null));
-
-module.exports = config;
+const allConf = require("./env/all");
+const env = process.env.NODE_ENV || "production";
+if (!["development", "production", "test"].includes(env)) {
+    throw new Error("Invalid NODE_ENV");
+}
+const envConf = require("./env/" + env);
+// Never print the merged config: it contains credentials.
+module.exports = { ...allConf, ...envConf };

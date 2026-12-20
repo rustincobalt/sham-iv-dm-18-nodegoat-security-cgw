@@ -1,3 +1,5 @@
+> **RGR hardened deployment:** the original tutorial credentials below are historical examples and no longer authenticate. See the stage 4 instructions in the parent repository. The laboratory deployment uses HTTPS and generated local credentials.
+
 # NodeGoat
 
 Being lightweight, fast, and scalable, Node.js is becoming a widely adopted platform for developing web applications. This project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.

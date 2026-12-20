@@ -4,3 +4,8 @@ docker-compose.yml
 .git
 .github
 .gitignore
+node_modules
+.env
+.env.*
+artifacts/local-tls
+artifacts/cert

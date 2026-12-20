@@ -1,19 +1,41 @@
-
 services:
   web:
     build: .
     environment:
-      NODE_ENV:
-      MONGODB_URI: mongodb://mongo:27017/nodegoat
-    command: sh -c "until nc -z -w 2 mongo 27017 && echo 'mongo is ready for connections' && node artifacts/db-reset.js && npm start; do sleep 2; done"
+      NODE_ENV: production
+      COOKIE_SECRET: ${COOKIE_SECRET:?Run the stage 4 setup}
+      CRYPTO_KEY: ${CRYPTO_KEY:?Run the stage 4 setup}
+      MONGO_APP_PASSWORD: ${MONGO_APP_PASSWORD:?Run the stage 4 setup}
+      BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD:?Run the stage 4 setup}
+      BOOTSTRAP_USER1_PASSWORD: ${BOOTSTRAP_USER1_PASSWORD:?Run the stage 4 setup}
+      BOOTSTRAP_USER2_PASSWORD: ${BOOTSTRAP_USER2_PASSWORD:?Run the stage 4 setup}
+    command: sh -c "node artifacts/db-reset.js && exec npm start"
+    volumes:
+      - ./artifacts/local-tls:/run/nodegoat-tls:ro
+    depends_on:
+      mongo:
+        condition: service_healthy
     networks:
       - isolated
 
   mongo:
     image: mongo:4.4
-    user: mongodb
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: nodegoat_root
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:?Run the stage 4 setup}
+      MONGO_APP_PASSWORD: ${MONGO_APP_PASSWORD:?Run the stage 4 setup}
+    command: ["mongod", "--auth", "--bind_ip_all"]
     expose:
       - 27017
+    volumes:
+      - mongo_hardened_data:/data/db
+      - ./artifacts/mongo-init/01-app-user.sh:/docker-entrypoint-initdb.d/01-app-user.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mongo --quiet --host mongo --username nodegoat_app --password \"$$MONGO_APP_PASSWORD\" --authenticationDatabase nodegoat nodegoat --eval 'quit(db.runCommand({find:\"users\",limit:1}).ok === 1 ? 0 : 1)'"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
     networks:
       - isolated
 
@@ -37,7 +59,9 @@ services:
 networks:
   frontend:
     driver: bridge
-
   isolated:
     driver: bridge
     internal: true
+
+volumes:
+  mongo_hardened_data:
