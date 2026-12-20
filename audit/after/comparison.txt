@@ -1,0 +1,29 @@
+Semgrep: 21 -> 24 (delta 3)
+npm audit: 158 -> 158 (delta 0)
+Gitleaks: 3 -> 0 (delta -3)
+
+SAST by rule
+html.security.plaintext-http-link.plaintext-http-link: 5 -> 5
+javascript.browser.security.eval-detected.eval-detected: 0 -> 3
+javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage: 0 -> 1
+javascript.express.security.audit.express-cookie-settings.express-cookie-session-default-name: 1 -> 0
+javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-domain: 1 -> 1
+javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-expires: 1 -> 1
+javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-httponly: 1 -> 0
+javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-path: 1 -> 0
+javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-secure: 1 -> 0
+javascript.express.security.audit.express-open-redirect.express-open-redirect: 1 -> 1
+javascript.lang.security.audit.code-string-concat.code-string-concat: 3 -> 3
+python.django.security.django-no-csrf-token.django-no-csrf-token: 0 -> 3
+yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag: 6 -> 6
+
+SCA by severity
+critical: 40 -> 40
+high: 63 -> 63
+low: 8 -> 8
+moderate: 47 -> 47
+
+Secrets by rule
+generic-api-key: 2 -> 0
+private-key: 1 -> 0
+WARNING: Semgrep reported errors; review the JSON before interpreting totals.

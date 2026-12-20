@@ -1,0 +1,35 @@
+Unable to find image 'semgrep/semgrep:1.189.0' locally
+1.189.0: Pulling from semgrep/semgrep
+Digest: sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40
+Status: Downloaded newer image for semgrep/semgrep:1.189.0
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 74 files tracked by git with 1074 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  <multilang>      60      74          Community    1074                                                                
+  js              153      27                                                                                           
+  html              1      24                                                                                           
+  json              4       5                                                                                           
+  yaml             35       4                                                                                           
+  dockerfile        6       2                                                                                           
+  bash              4       1                                                                                           
+                                                                                                                        
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 24 (24 blocking)
+ • Rules run: 259
+ • Targets scanned: 74
+ • Parsed lines: ~99.9%
+ • Scan skipped: 
+   ◦ Files matching .semgrepignore patterns: 7
+ • For a detailed list of skipped files and lines, run semgrep with the --verbose flag
+Ran 259 rules on 74 files: 24 findings.
