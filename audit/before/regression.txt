@@ -1,0 +1,7 @@
+VULNERABLE V01 -- Default credentials accepted
+VULNERABLE V02 -- Clickjacking protection missing
+VULNERABLE V03 -- HTTP login and insecure session cookie
+VULNERABLE V04 -- Hardcoded session secret accepted
+VULNERABLE V05 -- Sensitive information in startup logs
+VULNERABLE V06 -- Unauthenticated MongoDB read
+6/6 baseline weaknesses confirmed
